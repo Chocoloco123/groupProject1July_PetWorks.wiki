@@ -36,12 +36,24 @@ As a/an [user-type] I want [feature] so I [benefit]
 
 ## Answers
 ### Create answers
+* As a logged in user, I want to be able to write and post answers to questions.
+  * When I'm on the /questions/:id/answer page:
+    * I can write and submit an answer to the questions with the id specified in the path
 
 ### View answers
+* As a logged in user, I want to be able to view my answers to questions.
+  * When I'm on the /answers/:id page:
+    * I can view the specified answer 
 
 ### Edit/update answers
+* As a logged in user, I want to be able to edit answers I've previously posted to questions.
+  * When I'm on the /answers/:id/edit page:
+    * I can write and update the answer specified in the path
 
 ### Delete answers
+* As a logged in user, I want to be able to delete answers I've previously posted to questions.
+  * When I'm on the /answers/:id/delete page:
+    * I can delete the answer specified in the path
 
 ## Comments
 ### Create comments
