@@ -68,12 +68,12 @@ As a/an [user-type] I want [feature] so I [benefit]
       * I can select a comment to get/view.
 ### Edit/update comments
   * As a logged in user, I want to be able to update/edit comments.
-  * When I'm on the /comments/id/edit page:
-    * I can select and edit/update a comments.
+    * When I'm on the /comments/id/edit page:
+      * I can select and edit/update a comments.
 ### Delete comments
   * As a logged in user, I want to be able to delete comments.
-   * When I'm on the /comments/delete page:
-    * I can select and delete comments.
+    * When I'm on the /comments/delete page:
+      * I can select and delete comments.
 
 
 ## Search 
