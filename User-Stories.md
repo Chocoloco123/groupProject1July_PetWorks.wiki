@@ -55,14 +55,25 @@ As a/an [user-type] I want [feature] so I [benefit]
   * When I'm on the /answers/:id/delete page:
     * I can delete the answer specified in the path
 
-## Comments
+## Comments / JO
 ### Create comments
-
+ * As a logged in user, I want to be able to post comments.
+  * When I'm on the /new-comment page:
+    * I can write and submit a new comment.
+      * I can select a answer to comment/post to.
 ### View answers/comments
-
-### Edit/update answers/comments
-
-### Delete answers/comments
+ * As a logged in user, I want to be able to get comments.
+  * When I'm on the /comments page:
+    * I can view a comments.
+      * I can select a comment to get/view.
+### Edit/update comments
+  * As a logged in user, I want to be able to update/edit comments.
+  * When I'm on the /comments/id/edit page:
+    * I can select and edit/update a comments.
+### Delete comments
+  * As a logged in user, I want to be able to delete comments.
+   * When I'm on the /comments/delete page:
+    * I can select and delete comments.
 
 
 ## Search 
