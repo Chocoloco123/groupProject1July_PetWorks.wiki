@@ -13,16 +13,19 @@ Best Pals, a Quora clone, is a website for users to share thoughts, experiences,
 * Users can edit and delete their question(s).
 * Users can read their posted question.
 
-## 3. Answers/comments on answers
+## 3. Answers
 * Logged in users can post answers.
-* Logged in users can post comments on answers.
-* Logged in users can edit and delete their answer(s)/comment(s).
+* Logged in users can edit and delete their answer(s).
 
-## 4. Search Questions
+## 4. Comments on answers
+* Logged in users can post comments.
+* Logged in users can edit and delete their comment(s).
+
+## 5. Search Questions
 * Logged in users can search by keywords (REGEX?)
 * Users can filter search by tags
 
-## 5. Filter 
+## 6. Filter 
 * Filters feed based on category selected
 * Category selection will take you to category page, displaying all questions related to the category.
 
