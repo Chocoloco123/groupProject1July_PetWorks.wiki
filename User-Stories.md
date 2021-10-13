@@ -62,7 +62,7 @@
   * When I'm on the /answers/:id/delete page:
     * I can delete the answer specified in the path
 
-## Comments / JO
+## Comments 
 ### Create comments
  * As a logged in user, I want to be able to post comments.
   * When I'm on the /new-comment page:
