@@ -28,14 +28,23 @@
     * I can write and submit a new question
       * I can select a category to post to.
 ### View questions
-* 
+As a/an [user-type] I want [feature] so I [benefit]
 ### Edit/update questions
-
+As a/an [user-type] I want [feature] so I [benefit]
 ### Delete questions
+As a/an [user-type] I want [feature] so I [benefit]
 
+## Answers
+### Create answers
 
-## Answers/Comments
-### Create answers/comments
+### View answers
+
+### Edit/update answers
+
+### Delete answers
+
+## Comments
+### Create comments
 
 ### View answers/comments
 
