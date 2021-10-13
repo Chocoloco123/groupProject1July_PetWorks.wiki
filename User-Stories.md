@@ -24,15 +24,22 @@
 ## Questions 
 ### Create questions
 * As a logged in user, I want to be able to post questions.
-  * When I'm on the /new-question page:
+  * When I'm on the /questions/new-question page:
     * I can write and submit a new question
       * I can select a category to post to.
 ### View questions
-As a/an [user-type] I want [feature] so I [benefit]
+* As a user/guest, I want to be able to view questions.
+  * When I'm on the /questions page: 
+    * I can view all posts ordered chronologically (from newest to oldest).
+  * So that I can be caught up on all of the questions.
 ### Edit/update questions
-As a/an [user-type] I want [feature] so I [benefit]
+* As a logged in user, I want to be able to edit my post(s).
+  * When I'm on the /questions page, I can edit/update my question by /questions/:id.
+  * So that I can make changes to my posts if there are any typos.
 ### Delete questions
-As a/an [user-type] I want [feature] so I [benefit]
+* As a logged in user, I want to be able to delete a post.
+  * When I'm on the /questions page, I can delete my post by /questions/:id and the questions page will be updated in place without including the deleted question followed by it's answers and comments.
+  * So that I can delete content that isn't relevant. 
 
 ## Answers
 ### Create answers
