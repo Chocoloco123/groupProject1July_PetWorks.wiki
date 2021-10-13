@@ -83,9 +83,14 @@
       * I can select and delete comments.
 
 
-## Search 
-
+## Search
+* As a logged in user, I want to be able to search using keywords for questions.
+  * When I'm on the /questions/search (or all the pages depending) page:
+    * I can views a list of questions including the keyword entered into the search box
 
 ## Filter 
+* As a logged in user, I want to be able to filter questions by topic using a sidebar.
+  * When I'm on the home page or any of the filtered pages:
+    * I can views a list of questions that belong to the filtered category.
 
 
