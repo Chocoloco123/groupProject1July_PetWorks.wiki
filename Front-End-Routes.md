@@ -1,0 +1,71 @@
+# Front End Routes 
+
+
+## “/“ - Home Page 
+        GET / - Refresh home page
+        GET /signup - Page for signing up as a new user
+        GET /login - Page for logging in
+        GET /health - Page for health related questions
+        GET /nutrition - Page for nutrition related questions
+        GET /activities - Page for activities related questions
+        GET /training - Page for training related questions
+        GET /social - Page for meetup groups and questions
+        GET /guest - Page to login as guest user
+
+## "/signup" - Sign up page
+        GET /signup - Refreshes signup page
+        GET / - Home page
+        GET /login - Login page
+        GET /guest - Page to login as guest user
+        POST /signup - Signs user up and stores user to the database. Redirects user to home page.
+       
+
+## "/login" - Login page
+        GET /login - Refreshes login page
+        GET / - Home page
+        GET /signup - Sign up page
+        GET /guest - Page to login as guest user
+        POST /login - Logs user into account and redirects user to home page
+
+## "/health" - Health page 
+        GET / - Home page
+        GET /health - Page for health related questions
+        GET /nutrition - Page for nutrition related questions
+        GET /activities - Page for activities related questions
+        GET /training - Page for training related questions
+        GET /social - Page for meetup groups and questions
+
+## "/nutrition" - Nutrition page
+        GET / - Home page
+        GET /health - Page for health related questions
+        GET /nutrition - Page for nutrition related questions
+        GET /activities - Page for activities related questions
+        GET /training - Page for training related questions
+        GET /social - Page for meetup groups and questions
+
+## "/activities" - Activities page
+        GET / - Home page
+        GET /health - Page for health related questions
+        GET /nutrition - Page for nutrition related questions
+        GET /activities - Page for activities related questions
+        GET /training - Page for training related questions
+        GET /social - Page for meetup groups and questions
+
+## "/training" - Training page
+        GET / - Home page
+        GET /health - Page for health related questions
+        GET /nutrition - Page for nutrition related questions
+        GET /activities - Page for activities related questions
+        GET /training - Page for training related questions
+        GET /social - Page for meetup groups and questions
+
+## "/social" - Social page
+        GET / - Home page
+        GET /health - Page for health related questions
+        GET /nutrition - Page for nutrition related questions
+        GET /activities - Page for activities related questions
+        GET /training - Page for training related questions
+        GET /social - Page for meetup groups and questions
+
+
+
