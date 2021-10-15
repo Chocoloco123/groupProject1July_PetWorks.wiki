@@ -11,6 +11,7 @@
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
         GET /guest - Page to login as guest user
+        GET /questions/:id - Question page (specific to the id)
 
 ## "/signup" - Sign up page
         GET /signup - Refreshes signup page
@@ -34,6 +35,7 @@
         GET /activities - Page for activities related questions
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
+        GET /questions/:id - Question page (specific to the id)
 
 ## "/nutrition" - Nutrition page
         GET / - Home page
@@ -42,6 +44,7 @@
         GET /activities - Page for activities related questions
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
+        GET /questions/:id - Question page (specific to the id)
 
 ## "/activities" - Activities page
         GET / - Home page
@@ -50,6 +53,7 @@
         GET /activities - Page for activities related questions
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
+        GET /questions/:id - Question page (specific to the id)
 
 ## "/training" - Training page
         GET / - Home page
@@ -58,6 +62,7 @@
         GET /activities - Page for activities related questions
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
+        GET /questions/:id - Question page (specific to the id)
 
 ## "/social" - Social page
         GET / - Home page
@@ -66,6 +71,7 @@
         GET /activities - Page for activities related questions
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
+        GET /questions/:id - Question page (specific to the id)
 
 
 
