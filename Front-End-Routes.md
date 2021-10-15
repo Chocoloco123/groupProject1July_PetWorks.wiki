@@ -78,3 +78,5 @@
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
         GET /questions/:id - Question page (specific to the id)
+
+* to be implemented in the future
