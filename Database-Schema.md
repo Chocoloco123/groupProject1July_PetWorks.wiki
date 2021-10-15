@@ -19,6 +19,8 @@
 | title       | varchar   | not null              |
 | content     | text      | not null              |
 | category    | varchar   | not null              |
+| petType     | varchar   | not null              |
+
 
 * userId references users table
 
