@@ -3,14 +3,11 @@
 
 ## “/“ - Home Page 
         GET / - Refresh home page
-        GET /signup - Page for signing up as a new user
-        GET /login - Page for logging in
         GET /health - Page for health related questions
         GET /nutrition - Page for nutrition related questions
         GET /activities - Page for activities related questions
         GET /training - Page for training related questions
         GET /social - Page for meetup groups and questions
-        GET /guest - Page to login as guest user
         GET /questions/:id - Question page (specific to the id)
 
 ## "/signup" - Sign up page
@@ -73,5 +70,11 @@
         GET /social - Page for meetup groups and questions
         GET /questions/:id - Question page (specific to the id)
 
-
-
+## "/search" - Search page
+        GET / - Refresh search page
+        GET /health - Page for health related questions
+        GET /nutrition - Page for nutrition related questions
+        GET /activities - Page for activities related questions
+        GET /training - Page for training related questions
+        GET /social - Page for meetup groups and questions
+        GET /questions/:id - Question page (specific to the id)
