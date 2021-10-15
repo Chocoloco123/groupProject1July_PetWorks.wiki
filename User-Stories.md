@@ -11,6 +11,17 @@
 * When I enter invalid data on the sign-up form:
   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
   * So that I can try again without needing to refill forms I entered valid data into.
+- [ ] Create route for sign up form
+- [ ] Create pug template for sign up form
+  - [ ] Has first name, last name, username, email, password, and confirm password fields
+  - [ ] Has login button
+  - [ ] Has submit button
+  - [ ] Has demo user button
+- [ ] Create CSS for sign up pug template
+- [ ] Automatically logs in user and redirects to home page after submit
+- [ ] Keeps user logged in until log out button is clicked
+- [ ] Alert user of invalid input
+- [ ] Auto populate form fields with valid user inputs
 
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
