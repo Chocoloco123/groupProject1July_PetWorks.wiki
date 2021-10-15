@@ -16,7 +16,6 @@
 |-------------|-----------|-----------------------|
 | ID          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
-| title       | varchar   | not null              |
 | content     | text      | not null              |
 | category    | varchar   | not null              |
 | petType     | varchar   | not null              |
