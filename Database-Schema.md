@@ -29,7 +29,7 @@
 | ID          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
 | questionId  | integer   | foreign key, not null |
-| content     | text      | not null              |
+| answer      | text      | not null              |
 
 * userId references users table
 * questionId references questions table
