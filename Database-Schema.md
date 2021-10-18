@@ -7,7 +7,7 @@
 | username       | varchar   | not null, unique      |
 | firstName      | varchar   | not null              |
 | lastName       | varchar   | not null              |
-| email          | varchar   | not null, unique      |
+| emailAddress   | varchar   | not null, unique      |
 | hashedPassword | varchar   | not null, unique      |
  
 
@@ -17,7 +17,7 @@
 | ID          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
 | content     | text      | not null              |
-| category    | varchar   | not null              |
+| question    | varchar   | not null              |
 | petType     | varchar   | not null              |
 
 
