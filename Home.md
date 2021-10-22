@@ -2,7 +2,7 @@
 
 This project is based off of Quora.
 
-PetWorks, our Quora clone, is a social media application that allows users to ask questions and answer questions related to their pets and receive feedback from their community.
+PetWorks is a social media application that allows users to ask and answer questions related to their pets and receive feedback from their community.
 
 ## [Feature List](https://github.com/Chocoloco123/groupProject1July_PetWorks/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
